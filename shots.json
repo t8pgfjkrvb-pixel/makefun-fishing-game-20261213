@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=reel-legends-2026" },
+  { "name": "2-bite.jpg", "query": "?shot=bite&seed=reel-legends-2026" },
+  { "name": "3-catch.jpg", "query": "?shot=catch&seed=reel-legends-2026" },
+  { "name": "4-log.jpg", "query": "?shot=log&seed=reel-legends-2026" }
+]
